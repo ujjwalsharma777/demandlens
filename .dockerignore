@@ -1,0 +1,11 @@
+*
+!app.py
+!requirements.txt
+!.streamlit
+!.streamlit/config.toml
+!src
+!src/**
+!data
+!data/*.csv
+**/__pycache__
+**/*.egg-info

@@ -1,0 +1,451 @@
+dataset,sku,date,units,predicted,model
+sample_sales,K01,2026-09-22,12.0,14.742638752304035,Histogram boosting
+sample_sales,K01,2026-09-23,18.0,14.399658541937388,Histogram boosting
+sample_sales,K01,2026-09-24,15.0,14.142747505272121,Histogram boosting
+sample_sales,K01,2026-09-25,10.0,13.888908962245049,Histogram boosting
+sample_sales,K01,2026-09-26,18.0,16.927466860757228,Histogram boosting
+sample_sales,K01,2026-09-27,24.0,14.96231377583103,Histogram boosting
+sample_sales,K01,2026-09-28,21.0,14.597470578742737,Histogram boosting
+sample_sales,K01,2026-09-29,12.0,14.481211223066802,Histogram boosting
+sample_sales,K01,2026-09-30,15.0,15.084218739309627,Histogram boosting
+sample_sales,K01,2026-10-01,18.0,15.776614268169213,Histogram boosting
+sample_sales,K01,2026-10-02,9.0,15.409306405853696,Histogram boosting
+sample_sales,K01,2026-10-03,14.0,15.74368746750052,Histogram boosting
+sample_sales,K01,2026-10-04,21.0,15.911620341355883,Histogram boosting
+sample_sales,K01,2026-10-05,14.0,15.54677714426759,Histogram boosting
+sample_sales,K01,2026-10-06,12.0,15.675943699240833,Histogram boosting
+sample_sales,K01,2026-10-07,23.0,15.016308380444007,Histogram boosting
+sample_sales,K01,2026-10-08,14.0,14.650163927330352,Histogram boosting
+sample_sales,K01,2026-10-09,12.0,14.361532293507556,Histogram boosting
+sample_sales,K01,2026-10-10,17.0,17.661517721256974,Histogram boosting
+sample_sales,K01,2026-10-11,14.0,17.6723488694493,Histogram boosting
+sample_sales,K01,2026-10-12,19.0,10.931586129697715,Histogram boosting
+sample_sales,K01,2026-10-13,7.0,10.521921130598894,Histogram boosting
+sample_sales,K01,2026-10-14,11.0,11.910875307847407,Histogram boosting
+sample_sales,K01,2026-10-15,14.0,11.65396427118214,Histogram boosting
+sample_sales,K01,2026-10-16,14.0,11.587591405977685,Histogram boosting
+sample_sales,K01,2026-10-17,19.0,17.346593436143213,Histogram boosting
+sample_sales,K01,2026-10-18,19.0,17.35742458433554,Histogram boosting
+sample_sales,K01,2026-10-19,11.0,15.274871808211714,Histogram boosting
+sample_sales,K01,2026-10-20,16.0,15.275523428350192,Histogram boosting
+sample_sales,K01,2026-10-21,16.0,12.692618036269854,Histogram boosting
+sample_sales,K01,2026-10-22,16.0,11.320079582652074,Histogram boosting
+sample_sales,K01,2026-10-23,17.0,12.349863199586395,Histogram boosting
+sample_sales,K01,2026-10-24,11.0,16.348593847320082,Histogram boosting
+sample_sales,K01,2026-10-25,13.0,16.241831575341756,Histogram boosting
+sample_sales,K01,2026-10-26,13.0,17.306127630295695,Histogram boosting
+sample_sales,K01,2026-10-27,15.0,14.938664334737444,Histogram boosting
+sample_sales,K01,2026-10-28,12.0,12.841395988783352,Histogram boosting
+sample_sales,K01,2026-10-29,12.0,11.558598457814249,Histogram boosting
+sample_sales,K01,2026-10-30,16.0,12.909225299668549,Histogram boosting
+sample_sales,K01,2026-10-31,21.0,18.539436757691,Histogram boosting
+sample_sales,K01,2026-11-01,20.0,19.359037919187973,Histogram boosting
+sample_sales,K01,2026-11-02,15.0,15.610206260531662,Histogram boosting
+sample_sales,K01,2026-11-03,19.0,15.268390261045424,Histogram boosting
+sample_sales,K01,2026-11-04,20.0,13.243194052223808,Histogram boosting
+sample_sales,K01,2026-11-05,16.0,14.83126275221672,Histogram boosting
+sample_sales,K01,2026-11-06,18.0,16.86857255422199,Histogram boosting
+sample_sales,K01,2026-11-07,17.0,21.522786588748158,Histogram boosting
+sample_sales,K01,2026-11-08,20.0,19.62065431509345,Histogram boosting
+sample_sales,K01,2026-11-09,9.0,15.856242528877663,Histogram boosting
+sample_sales,K01,2026-11-10,13.0,17.232668342759474,Histogram boosting
+sample_sales,K01,2026-11-11,14.0,16.994934099514555,Histogram boosting
+sample_sales,K01,2026-11-12,20.0,17.466205202194608,Histogram boosting
+sample_sales,K01,2026-11-13,10.0,17.204746170407944,Histogram boosting
+sample_sales,K01,2026-11-14,20.0,19.466774552146,Histogram boosting
+sample_sales,K01,2026-11-15,19.0,19.360012280167673,Histogram boosting
+sample_sales,K01,2026-11-16,14.0,15.874147067289286,Histogram boosting
+sample_sales,K01,2026-11-17,22.0,17.196827535887987,Histogram boosting
+sample_sales,K01,2026-11-18,11.0,15.437681299426538,Histogram boosting
+sample_sales,K01,2026-11-19,14.0,13.000065052775726,Histogram boosting
+sample_sales,K01,2026-11-20,10.0,16.359689608463697,Histogram boosting
+sample_sales,K01,2026-11-21,27.0,20.205436586697473,Histogram boosting
+sample_sales,K01,2026-11-22,23.0,19.700759851781697,Histogram boosting
+sample_sales,K01,2026-11-23,23.0,16.304100268008824,Histogram boosting
+sample_sales,K01,2026-11-24,17.0,16.336361979437605,Histogram boosting
+sample_sales,K01,2026-11-25,13.0,15.9326175106078,Histogram boosting
+sample_sales,K01,2026-11-26,18.0,15.659434267258248,Histogram boosting
+sample_sales,K01,2026-11-27,15.0,16.024522419748557,Histogram boosting
+sample_sales,K01,2026-11-28,19.0,20.629719834995683,Histogram boosting
+sample_sales,K01,2026-11-29,21.0,19.98947817866046,Histogram boosting
+sample_sales,K01,2026-11-30,18.0,14.923851750063017,Histogram boosting
+sample_sales,K01,2026-12-01,17.0,14.21306427486258,Histogram boosting
+sample_sales,K01,2026-12-02,11.0,13.084195227655094,Histogram boosting
+sample_sales,K01,2026-12-03,16.0,13.36211845877079,Histogram boosting
+sample_sales,K01,2026-12-04,19.0,13.928622256153982,Histogram boosting
+sample_sales,K01,2026-12-05,21.0,19.248052427685344,Histogram boosting
+sample_sales,K01,2026-12-06,14.0,17.44242830143602,Histogram boosting
+sample_sales,K01,2026-12-07,19.0,13.34990945718828,Histogram boosting
+sample_sales,K01,2026-12-08,15.0,12.788858654454916,Histogram boosting
+sample_sales,K01,2026-12-09,10.0,15.2462902349837,Histogram boosting
+sample_sales,K01,2026-12-10,12.0,13.119010956812879,Histogram boosting
+sample_sales,K01,2026-12-11,12.0,14.308719310896588,Histogram boosting
+sample_sales,K01,2026-12-12,21.0,19.253310679730877,Histogram boosting
+sample_sales,K01,2026-12-13,15.0,21.081273779378435,Histogram boosting
+sample_sales,K01,2026-12-14,14.0,13.021720476761299,Histogram boosting
+sample_sales,K01,2026-12-15,15.0,12.826500759869548,Histogram boosting
+sample_sales,K01,2026-12-16,14.0,15.349699139123592,Histogram boosting
+sample_sales,K01,2026-12-17,13.0,14.814843782014655,Histogram boosting
+sample_sales,K01,2026-12-18,11.0,15.015516493556234,Histogram boosting
+sample_sales,K01,2026-12-19,21.0,19.51761496938735,Histogram boosting
+sample_sales,K01,2026-12-20,20.0,18.170543864025593,Histogram boosting
+sample_sales,K02,2026-09-22,27.0,18.976404190063477,XGBoost
+sample_sales,K02,2026-09-23,26.0,21.541996002197266,XGBoost
+sample_sales,K02,2026-09-24,18.0,20.9039306640625,XGBoost
+sample_sales,K02,2026-09-25,25.0,21.45087242126465,XGBoost
+sample_sales,K02,2026-09-26,27.0,28.92859649658203,XGBoost
+sample_sales,K02,2026-09-27,24.0,28.363473892211914,XGBoost
+sample_sales,K02,2026-09-28,25.0,20.448942184448242,XGBoost
+sample_sales,K02,2026-09-29,20.0,21.198671340942383,XGBoost
+sample_sales,K02,2026-09-30,19.0,20.323055267333984,XGBoost
+sample_sales,K02,2026-10-01,23.0,22.108667373657227,XGBoost
+sample_sales,K02,2026-10-02,36.0,20.231931686401367,XGBoost
+sample_sales,K02,2026-10-03,25.0,28.618850708007812,XGBoost
+sample_sales,K02,2026-10-04,29.0,28.053730010986328,XGBoost
+sample_sales,K02,2026-10-05,23.0,20.448942184448242,XGBoost
+sample_sales,K02,2026-10-06,27.0,21.92144203186035,XGBoost
+sample_sales,K02,2026-10-07,23.0,21.651107788085938,XGBoost
+sample_sales,K02,2026-10-08,23.0,21.013042449951172,XGBoost
+sample_sales,K02,2026-10-09,19.0,26.044837951660156,XGBoost
+sample_sales,K02,2026-10-10,27.0,24.057052612304688,XGBoost
+sample_sales,K02,2026-10-11,21.0,23.878276824951172,XGBoost
+sample_sales,K02,2026-10-12,27.0,18.753158569335938,XGBoost
+sample_sales,K02,2026-10-13,20.0,18.733734130859375,XGBoost
+sample_sales,K02,2026-10-14,23.0,19.035308837890625,XGBoost
+sample_sales,K02,2026-10-15,24.0,20.461116790771484,XGBoost
+sample_sales,K02,2026-10-16,18.0,21.902576446533203,XGBoost
+sample_sales,K02,2026-10-17,28.0,25.887048721313477,XGBoost
+sample_sales,K02,2026-10-18,28.0,25.931425094604492,XGBoost
+sample_sales,K02,2026-10-19,27.0,22.314680099487305,XGBoost
+sample_sales,K02,2026-10-20,27.0,21.601520538330078,XGBoost
+sample_sales,K02,2026-10-21,25.0,22.113882064819336,XGBoost
+sample_sales,K02,2026-10-22,26.0,21.55084991455078,XGBoost
+sample_sales,K02,2026-10-23,19.0,21.430667877197266,XGBoost
+sample_sales,K02,2026-10-24,28.0,26.484237670898438,XGBoost
+sample_sales,K02,2026-10-25,21.0,27.57192039489746,XGBoost
+sample_sales,K02,2026-10-26,16.0,22.235557556152344,XGBoost
+sample_sales,K02,2026-10-27,28.0,20.442493438720703,XGBoost
+sample_sales,K02,2026-10-28,18.0,21.022480010986328,XGBoost
+sample_sales,K02,2026-10-29,23.0,21.022480010986328,XGBoost
+sample_sales,K02,2026-10-30,29.0,21.777006149291992,XGBoost
+sample_sales,K02,2026-10-31,34.0,28.763351440429688,XGBoost
+sample_sales,K02,2026-11-01,30.0,29.197893142700195,XGBoost
+sample_sales,K02,2026-11-02,30.0,21.662731170654297,XGBoost
+sample_sales,K02,2026-11-03,24.0,21.60264778137207,XGBoost
+sample_sales,K02,2026-11-04,18.0,22.317407608032227,XGBoost
+sample_sales,K02,2026-11-05,23.0,22.72966194152832,XGBoost
+sample_sales,K02,2026-11-06,12.0,22.72966194152832,XGBoost
+sample_sales,K02,2026-11-07,32.0,29.346790313720703,XGBoost
+sample_sales,K02,2026-11-08,36.0,29.61014747619629,XGBoost
+sample_sales,K02,2026-11-09,19.0,22.401975631713867,XGBoost
+sample_sales,K02,2026-11-10,14.0,22.72966194152832,XGBoost
+sample_sales,K02,2026-11-11,22.0,22.72966194152832,XGBoost
+sample_sales,K02,2026-11-12,30.0,22.72966194152832,XGBoost
+sample_sales,K02,2026-11-13,14.0,22.72966194152832,XGBoost
+sample_sales,K02,2026-11-14,24.0,26.41465950012207,XGBoost
+sample_sales,K02,2026-11-15,31.0,27.232885360717773,XGBoost
+sample_sales,K02,2026-11-16,20.0,22.18347930908203,XGBoost
+sample_sales,K02,2026-11-17,19.0,22.123395919799805,XGBoost
+sample_sales,K02,2026-11-18,21.0,22.123395919799805,XGBoost
+sample_sales,K02,2026-11-19,30.0,21.81033706665039,XGBoost
+sample_sales,K02,2026-11-20,30.0,21.81033706665039,XGBoost
+sample_sales,K02,2026-11-21,26.0,25.17461585998535,XGBoost
+sample_sales,K02,2026-11-22,25.0,25.218992233276367,XGBoost
+sample_sales,K02,2026-11-23,17.0,22.184282302856445,XGBoost
+sample_sales,K02,2026-11-24,19.0,22.325654983520508,XGBoost
+sample_sales,K02,2026-11-25,22.0,22.285865783691406,XGBoost
+sample_sales,K02,2026-11-26,25.0,22.081357955932617,XGBoost
+sample_sales,K02,2026-11-27,25.0,22.411602020263672,XGBoost
+sample_sales,K02,2026-11-28,26.0,25.351686477661133,XGBoost
+sample_sales,K02,2026-11-29,29.0,25.292016983032227,XGBoost
+sample_sales,K02,2026-11-30,18.0,22.257305145263672,XGBoost
+sample_sales,K02,2026-12-01,26.0,22.398677825927734,XGBoost
+sample_sales,K02,2026-12-02,22.0,22.18181800842285,XGBoost
+sample_sales,K02,2026-12-03,21.0,22.790822982788086,XGBoost
+sample_sales,K02,2026-12-04,35.0,22.44405174255371,XGBoost
+sample_sales,K02,2026-12-05,35.0,27.67905044555664,XGBoost
+sample_sales,K02,2026-12-06,38.0,27.723426818847656,XGBoost
+sample_sales,K02,2026-12-07,19.0,23.616910934448242,XGBoost
+sample_sales,K02,2026-12-08,21.0,23.758283615112305,XGBoost
+sample_sales,K02,2026-12-09,21.0,23.24413299560547,XGBoost
+sample_sales,K02,2026-12-10,28.0,23.853137969970703,XGBoost
+sample_sales,K02,2026-12-11,21.0,17.110567092895508,XGBoost
+sample_sales,K02,2026-12-12,20.0,26.35231590270996,XGBoost
+sample_sales,K02,2026-12-13,17.0,26.3656063079834,XGBoost
+sample_sales,K02,2026-12-14,21.0,16.438079833984375,XGBoost
+sample_sales,K02,2026-12-15,28.0,17.04488754272461,XGBoost
+sample_sales,K02,2026-12-16,11.0,18.19015884399414,XGBoost
+sample_sales,K02,2026-12-17,17.0,19.458789825439453,XGBoost
+sample_sales,K02,2026-12-18,26.0,18.452392578125,XGBoost
+sample_sales,K02,2026-12-19,23.0,26.619264602661133,XGBoost
+sample_sales,K02,2026-12-20,21.0,27.140913009643555,XGBoost
+sample_sales,K03,2026-09-22,22.0,18.12238121032715,XGBoost
+sample_sales,K03,2026-09-23,17.0,20.506528854370117,XGBoost
+sample_sales,K03,2026-09-24,20.0,17.711835861206055,XGBoost
+sample_sales,K03,2026-09-25,21.0,17.796384811401367,XGBoost
+sample_sales,K03,2026-09-26,24.0,20.678117752075195,XGBoost
+sample_sales,K03,2026-09-27,20.0,21.048540115356445,XGBoost
+sample_sales,K03,2026-09-28,14.0,20.589021682739258,XGBoost
+sample_sales,K03,2026-09-29,18.0,21.064563751220703,XGBoost
+sample_sales,K03,2026-09-30,18.0,18.518245697021484,XGBoost
+sample_sales,K03,2026-10-01,25.0,18.518245697021484,XGBoost
+sample_sales,K03,2026-10-02,25.0,17.869943618774414,XGBoost
+sample_sales,K03,2026-10-03,17.0,20.68136215209961,XGBoost
+sample_sales,K03,2026-10-04,21.0,20.439374923706055,XGBoost
+sample_sales,K03,2026-10-05,18.0,20.589021682739258,XGBoost
+sample_sales,K03,2026-10-06,18.0,19.7187442779541,XGBoost
+sample_sales,K03,2026-10-07,19.0,18.636930465698242,XGBoost
+sample_sales,K03,2026-10-08,17.0,18.636930465698242,XGBoost
+sample_sales,K03,2026-10-09,11.0,17.38901710510254,XGBoost
+sample_sales,K03,2026-10-10,24.0,22.89206886291504,XGBoost
+sample_sales,K03,2026-10-11,24.0,25.158571243286133,XGBoost
+sample_sales,K03,2026-10-12,16.0,17.81649398803711,XGBoost
+sample_sales,K03,2026-10-13,15.0,20.002647399902344,XGBoost
+sample_sales,K03,2026-10-14,24.0,19.733877182006836,XGBoost
+sample_sales,K03,2026-10-15,17.0,15.806632041931152,XGBoost
+sample_sales,K03,2026-10-16,14.0,17.141441345214844,XGBoost
+sample_sales,K03,2026-10-17,28.0,20.202608108520508,XGBoost
+sample_sales,K03,2026-10-18,22.0,20.25601577758789,XGBoost
+sample_sales,K03,2026-10-19,18.0,17.62495994567871,XGBoost
+sample_sales,K03,2026-10-20,17.0,17.624048233032227,XGBoost
+sample_sales,K03,2026-10-21,17.0,17.35527801513672,XGBoost
+sample_sales,K03,2026-10-22,16.0,17.33330726623535,XGBoost
+sample_sales,K03,2026-10-23,17.0,17.248882293701172,XGBoost
+sample_sales,K03,2026-10-24,21.0,20.310779571533203,XGBoost
+sample_sales,K03,2026-10-25,26.0,20.364187240600586,XGBoost
+sample_sales,K03,2026-10-26,19.0,19.369653701782227,XGBoost
+sample_sales,K03,2026-10-27,20.0,18.207862854003906,XGBoost
+sample_sales,K03,2026-10-28,16.0,17.894105911254883,XGBoost
+sample_sales,K03,2026-10-29,13.0,17.894105911254883,XGBoost
+sample_sales,K03,2026-10-30,18.0,17.923826217651367,XGBoost
+sample_sales,K03,2026-10-31,12.0,21.519031524658203,XGBoost
+sample_sales,K03,2026-11-01,13.0,21.572439193725586,XGBoost
+sample_sales,K03,2026-11-02,20.0,18.3662052154541,XGBoost
+sample_sales,K03,2026-11-03,22.0,18.32200813293457,XGBoost
+sample_sales,K03,2026-11-04,20.0,18.008251190185547,XGBoost
+sample_sales,K03,2026-11-05,18.0,18.008251190185547,XGBoost
+sample_sales,K03,2026-11-06,22.0,17.923826217651367,XGBoost
+sample_sales,K03,2026-11-07,38.0,19.916934967041016,XGBoost
+sample_sales,K03,2026-11-08,21.0,19.9703426361084,XGBoost
+sample_sales,K03,2026-11-09,19.0,19.131328582763672,XGBoost
+sample_sales,K03,2026-11-10,17.0,19.08713150024414,XGBoost
+sample_sales,K03,2026-11-11,18.0,18.86784553527832,XGBoost
+sample_sales,K03,2026-11-12,18.0,18.33432960510254,XGBoost
+sample_sales,K03,2026-11-13,24.0,17.803630828857422,XGBoost
+sample_sales,K03,2026-11-14,16.0,20.751575469970703,XGBoost
+sample_sales,K03,2026-11-15,20.0,20.804983139038086,XGBoost
+sample_sales,K03,2026-11-16,17.0,17.948257446289062,XGBoost
+sample_sales,K03,2026-11-17,16.0,16.296476364135742,XGBoost
+sample_sales,K03,2026-11-18,22.0,16.593111038208008,XGBoost
+sample_sales,K03,2026-11-19,18.0,16.593111038208008,XGBoost
+sample_sales,K03,2026-11-20,26.0,17.3066349029541,XGBoost
+sample_sales,K03,2026-11-21,30.0,18.993345260620117,XGBoost
+sample_sales,K03,2026-11-22,17.0,19.0467529296875,XGBoost
+sample_sales,K03,2026-11-23,16.0,16.408178329467773,XGBoost
+sample_sales,K03,2026-11-24,17.0,18.50731086730957,XGBoost
+sample_sales,K03,2026-11-25,22.0,18.422832489013672,XGBoost
+sample_sales,K03,2026-11-26,18.0,18.323007583618164,XGBoost
+sample_sales,K03,2026-11-27,16.0,18.422832489013672,XGBoost
+sample_sales,K03,2026-11-28,17.0,20.40898323059082,XGBoost
+sample_sales,K03,2026-11-29,18.0,19.05574607849121,XGBoost
+sample_sales,K03,2026-11-30,14.0,18.50731086730957,XGBoost
+sample_sales,K03,2026-12-01,23.0,18.50731086730957,XGBoost
+sample_sales,K03,2026-12-02,20.0,18.422832489013672,XGBoost
+sample_sales,K03,2026-12-03,17.0,18.323007583618164,XGBoost
+sample_sales,K03,2026-12-04,20.0,18.422832489013672,XGBoost
+sample_sales,K03,2026-12-05,23.0,21.94280433654785,XGBoost
+sample_sales,K03,2026-12-06,28.0,22.21613311767578,XGBoost
+sample_sales,K03,2026-12-07,19.0,17.940019607543945,XGBoost
+sample_sales,K03,2026-12-08,15.0,17.940019607543945,XGBoost
+sample_sales,K03,2026-12-09,13.0,17.893461227416992,XGBoost
+sample_sales,K03,2026-12-10,15.0,17.619659423828125,XGBoost
+sample_sales,K03,2026-12-11,20.0,17.678569793701172,XGBoost
+sample_sales,K03,2026-12-12,20.0,21.484647750854492,XGBoost
+sample_sales,K03,2026-12-13,21.0,21.538055419921875,XGBoost
+sample_sales,K03,2026-12-14,15.0,18.309385299682617,XGBoost
+sample_sales,K03,2026-12-15,17.0,17.258827209472656,XGBoost
+sample_sales,K03,2026-12-16,18.0,17.414785385131836,XGBoost
+sample_sales,K03,2026-12-17,20.0,19.442768096923828,XGBoost
+sample_sales,K03,2026-12-18,18.0,17.03429412841797,XGBoost
+sample_sales,K03,2026-12-19,21.0,20.073017120361328,XGBoost
+sample_sales,K03,2026-12-20,18.0,20.1534481048584,XGBoost
+sample_sales,K04,2026-09-22,19.0,18.5,Four-week average
+sample_sales,K04,2026-09-23,13.0,21.5,Four-week average
+sample_sales,K04,2026-09-24,24.0,21.5,Four-week average
+sample_sales,K04,2026-09-25,15.0,22.25,Four-week average
+sample_sales,K04,2026-09-26,24.0,23.25,Four-week average
+sample_sales,K04,2026-09-27,26.0,25.75,Four-week average
+sample_sales,K04,2026-09-28,21.0,19.25,Four-week average
+sample_sales,K04,2026-09-29,19.0,18.5,Four-week average
+sample_sales,K04,2026-09-30,27.0,21.5,Four-week average
+sample_sales,K04,2026-10-01,14.0,21.5,Four-week average
+sample_sales,K04,2026-10-02,14.0,22.25,Four-week average
+sample_sales,K04,2026-10-03,35.0,23.25,Four-week average
+sample_sales,K04,2026-10-04,35.0,25.75,Four-week average
+sample_sales,K04,2026-10-05,24.0,19.25,Four-week average
+sample_sales,K04,2026-10-06,16.0,18.5,Four-week average
+sample_sales,K04,2026-10-07,31.0,21.5,Four-week average
+sample_sales,K04,2026-10-08,13.0,21.5,Four-week average
+sample_sales,K04,2026-10-09,13.0,22.25,Four-week average
+sample_sales,K04,2026-10-10,22.0,23.25,Four-week average
+sample_sales,K04,2026-10-11,31.0,25.75,Four-week average
+sample_sales,K04,2026-10-12,21.0,19.25,Four-week average
+sample_sales,K04,2026-10-13,18.0,18.5,Four-week average
+sample_sales,K04,2026-10-14,16.0,21.5,Four-week average
+sample_sales,K04,2026-10-15,25.0,21.5,Four-week average
+sample_sales,K04,2026-10-16,29.0,22.25,Four-week average
+sample_sales,K04,2026-10-17,25.0,23.25,Four-week average
+sample_sales,K04,2026-10-18,16.0,25.75,Four-week average
+sample_sales,K04,2026-10-19,13.0,19.25,Four-week average
+sample_sales,K04,2026-10-20,18.0,18.5,Four-week average
+sample_sales,K04,2026-10-21,14.0,21.5,Four-week average
+sample_sales,K04,2026-10-22,21.0,19.0,Four-week average
+sample_sales,K04,2026-10-23,18.0,17.75,Four-week average
+sample_sales,K04,2026-10-24,28.0,26.5,Four-week average
+sample_sales,K04,2026-10-25,20.0,27.0,Four-week average
+sample_sales,K04,2026-10-26,21.0,19.75,Four-week average
+sample_sales,K04,2026-10-27,18.0,17.75,Four-week average
+sample_sales,K04,2026-10-28,21.0,22.0,Four-week average
+sample_sales,K04,2026-10-29,23.0,19.0,Four-week average
+sample_sales,K04,2026-10-30,20.0,17.75,Four-week average
+sample_sales,K04,2026-10-31,22.0,26.5,Four-week average
+sample_sales,K04,2026-11-01,39.0,27.0,Four-week average
+sample_sales,K04,2026-11-02,30.0,19.75,Four-week average
+sample_sales,K04,2026-11-03,26.0,17.75,Four-week average
+sample_sales,K04,2026-11-04,29.0,22.0,Four-week average
+sample_sales,K04,2026-11-05,13.0,19.0,Four-week average
+sample_sales,K04,2026-11-06,26.0,17.75,Four-week average
+sample_sales,K04,2026-11-07,18.0,26.5,Four-week average
+sample_sales,K04,2026-11-08,30.0,27.0,Four-week average
+sample_sales,K04,2026-11-09,20.0,19.75,Four-week average
+sample_sales,K04,2026-11-10,18.0,17.75,Four-week average
+sample_sales,K04,2026-11-11,30.0,22.0,Four-week average
+sample_sales,K04,2026-11-12,19.0,19.0,Four-week average
+sample_sales,K04,2026-11-13,25.0,17.75,Four-week average
+sample_sales,K04,2026-11-14,21.0,26.5,Four-week average
+sample_sales,K04,2026-11-15,30.0,27.0,Four-week average
+sample_sales,K04,2026-11-16,15.0,19.75,Four-week average
+sample_sales,K04,2026-11-17,25.0,17.75,Four-week average
+sample_sales,K04,2026-11-18,15.0,22.0,Four-week average
+sample_sales,K04,2026-11-19,30.0,19.0,Four-week average
+sample_sales,K04,2026-11-20,24.0,17.75,Four-week average
+sample_sales,K04,2026-11-21,15.0,22.25,Four-week average
+sample_sales,K04,2026-11-22,32.0,29.75,Four-week average
+sample_sales,K04,2026-11-23,17.0,21.5,Four-week average
+sample_sales,K04,2026-11-24,21.0,21.75,Four-week average
+sample_sales,K04,2026-11-25,17.0,23.75,Four-week average
+sample_sales,K04,2026-11-26,20.0,21.25,Four-week average
+sample_sales,K04,2026-11-27,12.0,23.75,Four-week average
+sample_sales,K04,2026-11-28,25.0,22.25,Four-week average
+sample_sales,K04,2026-11-29,27.0,29.75,Four-week average
+sample_sales,K04,2026-11-30,26.0,21.5,Four-week average
+sample_sales,K04,2026-12-01,21.0,21.75,Four-week average
+sample_sales,K04,2026-12-02,17.0,23.75,Four-week average
+sample_sales,K04,2026-12-03,26.0,21.25,Four-week average
+sample_sales,K04,2026-12-04,26.0,23.75,Four-week average
+sample_sales,K04,2026-12-05,27.0,22.25,Four-week average
+sample_sales,K04,2026-12-06,30.0,29.75,Four-week average
+sample_sales,K04,2026-12-07,24.0,21.5,Four-week average
+sample_sales,K04,2026-12-08,14.0,21.75,Four-week average
+sample_sales,K04,2026-12-09,14.0,23.75,Four-week average
+sample_sales,K04,2026-12-10,20.0,21.25,Four-week average
+sample_sales,K04,2026-12-11,13.0,23.75,Four-week average
+sample_sales,K04,2026-12-12,23.0,22.25,Four-week average
+sample_sales,K04,2026-12-13,22.0,29.75,Four-week average
+sample_sales,K04,2026-12-14,24.0,21.5,Four-week average
+sample_sales,K04,2026-12-15,21.0,21.75,Four-week average
+sample_sales,K04,2026-12-16,19.0,23.75,Four-week average
+sample_sales,K04,2026-12-17,16.0,21.25,Four-week average
+sample_sales,K04,2026-12-18,20.0,23.75,Four-week average
+sample_sales,K04,2026-12-19,30.0,22.25,Four-week average
+sample_sales,K04,2026-12-20,34.0,29.75,Four-week average
+sample_sales,K05,2026-09-22,59.0,49.28431701660156,XGBoost
+sample_sales,K05,2026-09-23,53.0,47.129119873046875,XGBoost
+sample_sales,K05,2026-09-24,52.0,47.56443786621094,XGBoost
+sample_sales,K05,2026-09-25,55.0,47.2719841003418,XGBoost
+sample_sales,K05,2026-09-26,69.0,64.57130432128906,XGBoost
+sample_sales,K05,2026-09-27,68.0,62.50925827026367,XGBoost
+sample_sales,K05,2026-09-28,48.0,46.2849006652832,XGBoost
+sample_sales,K05,2026-09-29,46.0,46.51987838745117,XGBoost
+sample_sales,K05,2026-09-30,45.0,43.65291976928711,XGBoost
+sample_sales,K05,2026-10-01,55.0,54.17177200317383,XGBoost
+sample_sales,K05,2026-10-02,54.0,51.73203659057617,XGBoost
+sample_sales,K05,2026-10-03,76.0,63.2744140625,XGBoost
+sample_sales,K05,2026-10-04,70.0,59.47744369506836,XGBoost
+sample_sales,K05,2026-10-05,68.0,50.36699295043945,XGBoost
+sample_sales,K05,2026-10-06,75.0,50.63547134399414,XGBoost
+sample_sales,K05,2026-10-07,53.0,50.624393463134766,XGBoost
+sample_sales,K05,2026-10-08,60.0,48.798709869384766,XGBoost
+sample_sales,K05,2026-10-09,54.0,47.81425857543945,XGBoost
+sample_sales,K05,2026-10-10,50.0,61.46738815307617,XGBoost
+sample_sales,K05,2026-10-11,55.0,59.62527847290039,XGBoost
+sample_sales,K05,2026-10-12,45.0,48.964595794677734,XGBoost
+sample_sales,K05,2026-10-13,47.0,49.19957733154297,XGBoost
+sample_sales,K05,2026-10-14,47.0,49.46344757080078,XGBoost
+sample_sales,K05,2026-10-15,58.0,49.898765563964844,XGBoost
+sample_sales,K05,2026-10-16,61.0,49.404380798339844,XGBoost
+sample_sales,K05,2026-10-17,68.0,61.63349151611328,XGBoost
+sample_sales,K05,2026-10-18,68.0,59.7913818359375,XGBoost
+sample_sales,K05,2026-10-19,38.0,49.86332321166992,XGBoost
+sample_sales,K05,2026-10-20,37.0,50.854820251464844,XGBoost
+sample_sales,K05,2026-10-21,51.0,50.84374237060547,XGBoost
+sample_sales,K05,2026-10-22,41.0,50.391136169433594,XGBoost
+sample_sales,K05,2026-10-23,41.0,50.189205169677734,XGBoost
+sample_sales,K05,2026-10-24,58.0,62.226261138916016,XGBoost
+sample_sales,K05,2026-10-25,53.0,60.384151458740234,XGBoost
+sample_sales,K05,2026-10-26,49.0,49.37863540649414,XGBoost
+sample_sales,K05,2026-10-27,67.0,49.56227493286133,XGBoost
+sample_sales,K05,2026-10-28,44.0,52.04954528808594,XGBoost
+sample_sales,K05,2026-10-29,54.0,51.295074462890625,XGBoost
+sample_sales,K05,2026-10-30,57.0,50.66448211669922,XGBoost
+sample_sales,K05,2026-10-31,61.0,65.24188995361328,XGBoost
+sample_sales,K05,2026-11-01,80.0,64.75230407714844,XGBoost
+sample_sales,K05,2026-11-02,66.0,53.66012191772461,XGBoost
+sample_sales,K05,2026-11-03,61.0,53.66012191772461,XGBoost
+sample_sales,K05,2026-11-04,62.0,50.977664947509766,XGBoost
+sample_sales,K05,2026-11-05,76.0,52.07362747192383,XGBoost
+sample_sales,K05,2026-11-06,57.0,51.87169647216797,XGBoost
+sample_sales,K05,2026-11-07,57.0,64.36872863769531,XGBoost
+sample_sales,K05,2026-11-08,73.0,57.630157470703125,XGBoost
+sample_sales,K05,2026-11-09,41.0,49.38868713378906,XGBoost
+sample_sales,K05,2026-11-10,49.0,49.38868713378906,XGBoost
+sample_sales,K05,2026-11-11,36.0,50.55264663696289,XGBoost
+sample_sales,K05,2026-11-12,48.0,50.93635559082031,XGBoost
+sample_sales,K05,2026-11-13,55.0,50.73442459106445,XGBoost
+sample_sales,K05,2026-11-14,76.0,60.4156379699707,XGBoost
+sample_sales,K05,2026-11-15,62.0,60.17163848876953,XGBoost
+sample_sales,K05,2026-11-16,54.0,45.5245361328125,XGBoost
+sample_sales,K05,2026-11-17,46.0,43.91664505004883,XGBoost
+sample_sales,K05,2026-11-18,57.0,45.080604553222656,XGBoost
+sample_sales,K05,2026-11-19,42.0,45.46431350708008,XGBoost
+sample_sales,K05,2026-11-20,63.0,45.26238250732422,XGBoost
+sample_sales,K05,2026-11-21,63.0,62.595970153808594,XGBoost
+sample_sales,K05,2026-11-22,65.0,61.27288055419922,XGBoost
+sample_sales,K05,2026-11-23,47.0,50.32460021972656,XGBoost
+sample_sales,K05,2026-11-24,49.0,48.83217239379883,XGBoost
+sample_sales,K05,2026-11-25,50.0,48.99222183227539,XGBoost
+sample_sales,K05,2026-11-26,40.0,47.89022445678711,XGBoost
+sample_sales,K05,2026-11-27,52.0,48.646575927734375,XGBoost
+sample_sales,K05,2026-11-28,54.0,65.49137115478516,XGBoost
+sample_sales,K05,2026-11-29,55.0,63.64925003051758,XGBoost
+sample_sales,K05,2026-11-30,57.0,53.641326904296875,XGBoost
+sample_sales,K05,2026-12-01,54.0,51.3151741027832,XGBoost
+sample_sales,K05,2026-12-02,55.0,52.167091369628906,XGBoost
+sample_sales,K05,2026-12-03,73.0,52.39383316040039,XGBoost
+sample_sales,K05,2026-12-04,60.0,52.73949432373047,XGBoost
+sample_sales,K05,2026-12-05,76.0,65.15001678466797,XGBoost
+sample_sales,K05,2026-12-06,63.0,60.11911392211914,XGBoost
+sample_sales,K05,2026-12-07,75.0,51.536476135253906,XGBoost
+sample_sales,K05,2026-12-08,41.0,51.04966735839844,XGBoost
+sample_sales,K05,2026-12-09,43.0,50.181312561035156,XGBoost
+sample_sales,K05,2026-12-10,52.0,50.40174102783203,XGBoost
+sample_sales,K05,2026-12-11,58.0,47.98928451538086,XGBoost
+sample_sales,K05,2026-12-12,52.0,60.865718841552734,XGBoost
+sample_sales,K05,2026-12-13,65.0,57.42162322998047,XGBoost
+sample_sales,K05,2026-12-14,52.0,48.420833587646484,XGBoost
+sample_sales,K05,2026-12-15,51.0,47.934024810791016,XGBoost
+sample_sales,K05,2026-12-16,42.0,46.89337158203125,XGBoost
+sample_sales,K05,2026-12-17,55.0,47.605255126953125,XGBoost
+sample_sales,K05,2026-12-18,58.0,47.14833068847656,XGBoost
+sample_sales,K05,2026-12-19,60.0,58.164432525634766,XGBoost
+sample_sales,K05,2026-12-20,60.0,54.17152786254883,XGBoost

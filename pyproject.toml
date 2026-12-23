@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "demandlens"
+version = "1.0.0"
+description = "Retail demand forecasting and inventory decision support portfolio demo"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26,<3.0",
+  "pandas>=2.1,<3.0",
+  "scikit-learn>=1.4,<2.0",
+  "streamlit>=1.55,<2.0",
+  "xgboost>=2.1,<4",
+  "threadpoolctl>=3.5,<4",
+  "openpyxl>=3.1,<4",
+  "plotly>=5.20,<7.0",
+  "joblib>=1.3,<2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
